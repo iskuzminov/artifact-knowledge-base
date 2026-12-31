@@ -24,6 +24,7 @@ htmlcov/
 *.sqlite3-wal
 *.sqlite3-shm
 /.AKBVault/
+/Vault/
 
 # Состояние Obsidian (не относится к преднастройкам)
 **/.obsidian/workspace.json
