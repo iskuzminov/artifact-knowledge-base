@@ -1,0 +1,21 @@
+{
+  "name": "akb-agent-bundle",
+  "version": "1.2.0",
+  "description": "Агент, навык и команды AKB для добавления артефактов через MCP-сервер",
+  "config": "opencode.json",
+  "assets": {
+    "agents": [
+      "agents/akb-curator.md"
+    ],
+    "skills": [
+      "skills/akb-artifacts/SKILL.md",
+      "skills/akb-artifacts/references/contract.md"
+    ],
+    "commands": [
+      "commands/akb/add.md",
+      "commands/akb/link.md",
+      "commands/akb/book.md",
+      "commands/akb/research.md"
+    ]
+  }
+}

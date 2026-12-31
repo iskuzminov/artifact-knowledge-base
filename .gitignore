@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+*.egg
+
+# Кэши инструментов
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+htmlcov/
+
+# Локальные данные AKB / SQLite
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+/.AKBVault/
+
+# Состояние Obsidian (не относится к преднастройкам)
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/.trash/
+.trash/
+
+# Логи и временные файлы
+*.log
+_tmp_*.py
+*.tmp
+
+# Секреты и локальные настройки
+.env
+.env.*
+!.env.example
+
+# IDE и ОС
+.vscode/
+.idea/
+*.iml
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
